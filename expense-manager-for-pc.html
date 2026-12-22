@@ -66,130 +66,137 @@
   </script>
 
   <link rel="icon" type="image/png" href="assets/logo.png" />
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="bg-[#0C0C1E] text-white font-sans">
+<body>
 
-  <!-- Navbar -->
-  <nav class="flex justify-between items-center px-6 md:px-16 py-4 bg-[#0C0C1E]/90 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-white/5">
-    <div class="flex items-center gap-3">
-      <img src="assets/logo.png" alt="Expense Manager Logo" class="w-9 h-9 rounded-xl" />
-      <a href="index.html" class="text-2xl font-bold text-white hover:text-[#7B61FF] transition">Expense Manager</a>
-    </div>
-    <div class="flex items-center gap-6">
-      <a href="index.html" class="text-gray-300 hover:text-[#7B61FF] transition hidden md:block">Home</a>
-      <a href="blog.html" class="text-gray-300 hover:text-[#7B61FF] transition">Blog</a>
-      <a href="https://play.google.com/store/apps/details?id=vsolutions.expenses" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-[#7B61FF] to-[#9D7BFF] text-white px-4 py-2 rounded-full text-sm font-medium transition-all">Download App</a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <div class="container nav-inner">
+      <a href="./" class="logo" aria-label="Expense Manager home">
+        <img src="assets/logo.png" alt="Expense Manager Logo" width="40" height="40">
+        <span>Expense Manager</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#privacy">Privacy</a></li>
+        <li><a href="index.html#premium">Premium</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+      <a href="index.html#download" class="btn nav-cta">Get the app</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </nav>
 
-  <main class="pt-32 pb-20 px-6 md:px-16">
-    <div class="max-w-4xl mx-auto">
+  <main class="page">
+    <div class="wrap">
 
-      <header class="mb-12">
-        <span class="inline-block px-3 py-1 bg-[#4ECDC4]/20 text-[#4ECDC4] rounded-full text-sm font-semibold mb-4">WEB COMPANION</span>
-        <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">Expense Manager for PC</h1>
-        <p class="text-xl text-gray-300 leading-relaxed mb-8">You can use Expense Manager on a computer through your web browser. There is nothing to install on the PC: your phone shares your data over your own Wi-Fi, and the browser shows it on the big screen. This feature is called Web Companion and is part of Premium.</p>
+      <header class="page-head">
+        <span class="kicker">WEB COMPANION</span>
+        <h1>Expense Manager for PC</h1>
+        <p class="lead">You can use Expense Manager on a computer through your web browser. There is nothing to install on the PC: your phone shares your data over your own Wi-Fi, and the browser shows it on the big screen. This feature is called Web Companion and is part of Premium.</p>
       </header>
 
-      <div class="max-w-none">
+      <div class="doc">
 
-        <h2 class="text-3xl font-bold mt-12 mb-6">How to Connect Your Phone and PC</h2>
-        <ol class="space-y-6 mb-8">
-          <li class="flex gap-4">
-            <span class="flex-shrink-0 w-8 h-8 bg-[#7B61FF] rounded-full flex items-center justify-center font-bold text-sm">1</span>
+        <h2>How to Connect Your Phone and PC</h2>
+        <ol class="plain">
+          <li class="step">
+            <span class="num">1</span>
             <div>
-              <h3 class="font-semibold text-white mb-2">Install the app on your phone</h3>
-              <p class="text-gray-300">Get Expense Manager from Google Play or the App Store and add your accounts. Your phone is where the data is kept.</p>
+              <h3>Install the app on your phone</h3>
+              <p>Get Expense Manager from Google Play or the App Store and add your accounts. Your phone is where the data is kept.</p>
             </div>
           </li>
-          <li class="flex gap-4">
-            <span class="flex-shrink-0 w-8 h-8 bg-[#7B61FF] rounded-full flex items-center justify-center font-bold text-sm">2</span>
+          <li class="step">
+            <span class="num">2</span>
             <div>
-              <h3 class="font-semibold text-white mb-2">Use the same Wi-Fi</h3>
-              <p class="text-gray-300">Connect your phone and your computer to the same Wi-Fi network.</p>
+              <h3>Use the same Wi-Fi</h3>
+              <p>Connect your phone and your computer to the same Wi-Fi network.</p>
             </div>
           </li>
-          <li class="flex gap-4">
-            <span class="flex-shrink-0 w-8 h-8 bg-[#7B61FF] rounded-full flex items-center justify-center font-bold text-sm">3</span>
+          <li class="step">
+            <span class="num">3</span>
             <div>
-              <h3 class="font-semibold text-white mb-2">Start Web Companion</h3>
-              <p class="text-gray-300">In the app, open Settings, choose Web Companion and tap Connect.</p>
+              <h3>Start Web Companion</h3>
+              <p>In the app, open Settings, choose Web Companion and tap Connect.</p>
             </div>
           </li>
-          <li class="flex gap-4">
-            <span class="flex-shrink-0 w-8 h-8 bg-[#7B61FF] rounded-full flex items-center justify-center font-bold text-sm">4</span>
+          <li class="step">
+            <span class="num">4</span>
             <div>
-              <h3 class="font-semibold text-white mb-2">Open the address on your PC</h3>
-              <p class="text-gray-300">Type the address shown on your phone into your browser.</p>
+              <h3>Open the address on your PC</h3>
+              <p>Type the address shown on your phone into your browser.</p>
             </div>
           </li>
-          <li class="flex gap-4">
-            <span class="flex-shrink-0 w-8 h-8 bg-[#7B61FF] rounded-full flex items-center justify-center font-bold text-sm">5</span>
+          <li class="step">
+            <span class="num">5</span>
             <div>
-              <h3 class="font-semibold text-white mb-2">Enter the 6-digit code</h3>
-              <p class="text-gray-300">The code on your phone links that browser to your app. Keep the app open on your phone while you work.</p>
+              <h3>Enter the 6-digit code</h3>
+              <p>The code on your phone links that browser to your app. Keep the app open on your phone while you work.</p>
             </div>
           </li>
         </ol>
 
-        <h2 class="text-3xl font-bold mt-12 mb-6">What You Can Do on the PC</h2>
-        <div class="overflow-x-auto mb-8">
-          <table class="w-full border-collapse text-left text-gray-300">
-            <thead><tr><th class="p-3 border border-white/10 text-white">Task</th><th class="p-3 border border-white/10 text-white">On the PC</th></tr></thead>
+        <h2>What You Can Do on the PC</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Task</th><th>On the PC</th></tr></thead>
             <tbody>
-            <tr><td class="p-3 border border-white/10">See your dashboard, monthly trend and category charts</td><td class="p-3 border border-white/10">Yes</td></tr>
-            <tr><td class="p-3 border border-white/10">Search and filter transactions</td><td class="p-3 border border-white/10">Yes</td></tr>
-            <tr><td class="p-3 border border-white/10">Add, edit and delete income and expenses</td><td class="p-3 border border-white/10">Yes</td></tr>
-            <tr><td class="p-3 border border-white/10">Download a PDF statement</td><td class="p-3 border border-white/10">Yes</td></tr>
-            <tr><td class="p-3 border border-white/10">See accounts, balances and categories</td><td class="p-3 border border-white/10">Yes, view only</td></tr>
-            <tr><td class="p-3 border border-white/10">See transfers between accounts</td><td class="p-3 border border-white/10">Yes. Add or edit them on your phone</td></tr>
-            <tr><td class="p-3 border border-white/10">Change accounts, categories or app settings</td><td class="p-3 border border-white/10">On your phone</td></tr>
+            <tr><td>See your dashboard, monthly trend and category charts</td><td>Yes</td></tr>
+            <tr><td>Search and filter transactions</td><td>Yes</td></tr>
+            <tr><td>Add, edit and delete income and expenses</td><td>Yes</td></tr>
+            <tr><td>Download a PDF statement</td><td>Yes</td></tr>
+            <tr><td>See accounts, balances and categories</td><td>Yes, view only</td></tr>
+            <tr><td>See transfers between accounts</td><td>Yes. Add or edit them on your phone</td></tr>
+            <tr><td>Change accounts, categories or app settings</td><td>On your phone</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="text-gray-300 leading-relaxed mb-6">It is most useful for jobs that are slow on a small screen, such as entering a week of receipts, searching for an old purchase, or checking your spending at the end of the month.</p>
+        <p>It is most useful for jobs that are slow on a small screen, such as entering a week of receipts, searching for an old purchase, or checking your spending at the end of the month.</p>
 
-        <h2 class="text-3xl font-bold mt-12 mb-6">Which Computers Work?</h2>
-        <p class="text-gray-300 leading-relaxed mb-6">Any computer with a modern web browser, including Windows PCs, Macs, Linux computers and Chromebooks. If the page does not load, check that both devices are on the same Wi-Fi, then try another browser. Some public, office and guest networks stop devices from talking to each other, so a home network works best.</p>
+        <h2>Which Computers Work?</h2>
+        <p>Any computer with a modern web browser, including Windows PCs, Macs, Linux computers and Chromebooks. If the page does not load, check that both devices are on the same Wi-Fi, then try another browser. Some public, office and guest networks stop devices from talking to each other, so a home network works best.</p>
 
-        <h2 class="text-3xl font-bold mt-12 mb-6">Where Your Data Goes</h2>
-        <p class="text-gray-300 leading-relaxed mb-6">Your transactions move directly between your phone and your browser on your local network. They are not uploaded to our servers. For safety, each session ends after 30 minutes and you need the code from your phone to connect. Use it on a Wi-Fi network you trust.</p>
+        <h2>Where Your Data Goes</h2>
+        <p>Your transactions move directly between your phone and your browser on your local network. They are not uploaded to our servers. For safety, each session ends after 30 minutes and you need the code from your phone to connect. Use it on a Wi-Fi network you trust.</p>
 
-        <h2 class="text-3xl font-bold mt-12 mb-6">Frequently Asked Questions</h2>
-        <div class="bg-[#1D1D35]/50 p-6 rounded-2xl border border-white/5 mb-8">
-          <h3 class="text-xl font-semibold mb-4">Is there a Windows or Mac version to download?</h3>
-          <p class="text-gray-300 leading-relaxed">No. There is no separate desktop program. You use the app on your phone and open Web Companion in the browser on your computer.</p>
+        <h2>Frequently Asked Questions</h2>
+        <div class="box">
+          <h3>Is there a Windows or Mac version to download?</h3>
+          <p>No. There is no separate desktop program. You use the app on your phone and open Web Companion in the browser on your computer.</p>
         </div>
-        <div class="bg-[#1D1D35]/50 p-6 rounded-2xl border border-white/5 mb-8">
-          <h3 class="text-xl font-semibold mb-4">Is there an online version of Expense Manager?</h3>
-          <p class="text-gray-300 leading-relaxed">Not a website you log in to from anywhere. Expense Manager keeps your data on your phone, so the browser version works only while your phone is connected on the same Wi-Fi.</p>
+        <div class="box">
+          <h3>Is there an online version of Expense Manager?</h3>
+          <p>Not a website you log in to from anywhere. Expense Manager keeps your data on your phone, so the browser version works only while your phone is connected on the same Wi-Fi.</p>
         </div>
-        <div class="bg-[#1D1D35]/50 p-6 rounded-2xl border border-white/5 mb-8">
-          <h3 class="text-xl font-semibold mb-4">Is it free to use on a PC?</h3>
-          <p class="text-gray-300 leading-relaxed">The app is free to download and use on your phone. Web Companion is a Premium feature, unlocked with a one-time upgrade.</p>
+        <div class="box">
+          <h3>Is it free to use on a PC?</h3>
+          <p>The app is free to download and use on your phone. Web Companion is a Premium feature, unlocked with a one-time upgrade.</p>
         </div>
-        <div class="bg-[#1D1D35]/50 p-6 rounded-2xl border border-white/5 mb-8">
-          <h3 class="text-xl font-semibold mb-4">Do I need an internet connection?</h3>
-          <p class="text-gray-300 leading-relaxed">Your phone and computer need to be on the same Wi-Fi network. Your transactions travel over that network, not through an online account.</p>
+        <div class="box">
+          <h3>Do I need an internet connection?</h3>
+          <p>Your phone and computer need to be on the same Wi-Fi network. Your transactions travel over that network, not through an online account.</p>
         </div>
-        <div class="bg-[#1D1D35]/50 p-6 rounded-2xl border border-white/5 mb-8">
-          <h3 class="text-xl font-semibold mb-4">Do changes made on the PC show on my phone?</h3>
-          <p class="text-gray-300 leading-relaxed">Yes. The browser works with the data on your phone, so anything you add or edit is saved there.</p>
+        <div class="box">
+          <h3>Do changes made on the PC show on my phone?</h3>
+          <p>Yes. The browser works with the data on your phone, so anything you add or edit is saved there.</p>
         </div>
 
-        <div class="bg-gradient-to-r from-[#7B61FF] to-[#9D7BFF] p-8 rounded-2xl text-center mt-12">
-          <h2 class="text-2xl font-bold mb-4">Start on Your Phone, Continue on Your PC</h2>
-          <p class="text-white/90 mb-6">Download Expense Manager for free. No sign-up needed.</p>
-          <div class="flex flex-wrap justify-center items-center gap-4">
-          <a href="https://play.google.com/store/apps/details?id=vsolutions.expenses" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-white text-[#7B61FF] px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition-all">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+        <div class="cta-inline">
+          <h2>Start on Your Phone, Continue on Your PC</h2>
+          <p>Download Expense Manager for free. No sign-up needed.</p>
+          <div class="btn-row">
+          <a href="https://play.google.com/store/apps/details?id=vsolutions.expenses" target="_blank" rel="noopener noreferrer" class="store-btn">
+            <svg class="i24" viewBox="0 0 24 24" fill="currentColor">
               <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
             </svg>
             Download Free on Google Play
           </a>
-          <a href="https://apps.apple.com/app/id6832881176" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-white text-[#7B61FF] px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition-all">
-            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+          <a href="https://apps.apple.com/app/id6832881176" target="_blank" rel="noopener noreferrer" class="store-btn">
+            <svg class="i24" viewBox="0 0 24 24" fill="currentColor">
               <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.17 15.92,2.13C16.05,3.3 15.58,4.47 14.88,5.31C14.19,6.16 13.05,6.82 11.94,6.73C11.79,5.58 12.35,4.38 13,3.5Z"/>
             </svg>
             Download on the App Store
@@ -199,16 +206,16 @@
 
       </div>
 
-      <div class="mt-16 pt-12 border-t border-white/10">
-        <h2 class="text-2xl font-bold mb-8">Related Guides</h2>
-        <div class="grid md:grid-cols-2 gap-6">
-          <a href="blog/best-offline-expense-tracker-android-2026.html" class="bg-[#1D1D35]/50 p-6 rounded-2xl border border-white/5 hover:border-[#7B61FF]/30 transition-all">
-            <h3 class="font-semibold text-white mb-2 hover:text-[#7B61FF]">Best Offline Expense Tracker App for Android &amp; iPhone</h3>
-            <p class="text-gray-400 text-sm">How to check that an app really works offline, and which features matter.</p>
+      <div class="related">
+        <h2>Related Guides</h2>
+        <div class="grid2">
+          <a href="blog/best-offline-expense-tracker-android-2026.html" class="post">
+            <h3>Best Offline Expense Tracker App for Android &amp; iPhone</h3>
+            <p>How to check that an app really works offline, and which features matter.</p>
           </a>
-          <a href="expense-manager-iphone.html" class="bg-[#1D1D35]/50 p-6 rounded-2xl border border-white/5 hover:border-[#7B61FF]/30 transition-all">
-            <h3 class="font-semibold text-white mb-2 hover:text-[#7B61FF]">Expense Manager for iPhone</h3>
-            <p class="text-gray-400 text-sm">What the iPhone app does, what is free, and how to move from Android.</p>
+          <a href="expense-manager-iphone.html" class="post">
+            <h3>Expense Manager for iPhone</h3>
+            <p>What the iPhone app does, what is free, and how to move from Android.</p>
           </a>
         </div>
       </div>
@@ -217,23 +224,56 @@
   </main>
 
   <!-- Footer -->
-  <footer class="py-12 px-6 border-t border-white/5">
-    <div class="max-w-6xl mx-auto">
-      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-        <div class="flex items-center gap-3">
-          <img src="assets/logo.png" alt="Expense Manager Logo" class="w-8 h-8 rounded-lg" />
-          <span class="text-white font-semibold text-lg">Expense Manager</span>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="./" class="logo"><img src="assets/logo.png" alt="Expense Manager Logo" width="40" height="40" loading="lazy"><span>Expense Manager</span></a>
+          <p>A free, offline expense tracker and budget planner for Android and iPhone. Made by <a href="https://yoursoft.in" rel="noopener">YourSoft</a>.</p>
         </div>
-        <div class="flex flex-wrap justify-center items-center gap-4 text-sm text-gray-400">
-          <a href="index.html" class="hover:text-[#7B61FF] transition">Home</a>
-          <span>•</span>
-          <a href="blog.html" class="hover:text-[#7B61FF] transition">Blog</a>
-          <span>•</span>
-          <a href="privacy-policy.html" class="hover:text-[#7B61FF] transition">Privacy Policy</a>
+        <div>
+          <h4>App</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#premium">Premium</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
         </div>
+        <div>
+          <h4>Guides</h4>
+          <ul>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="expense-manager-for-pc.html">For PC</a></li>
+            <li><a href="expense-manager-iphone.html">For iPhone</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help and legal</h4>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="mailto:vappsolution@gmail.com?subject=Expense%20Manager%20support">Support</a></li>
+            <li><a href="https://yoursoft.in" rel="noopener">YourSoft</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Expense Manager — Made with ❤️ in India</span>
+        <span>Made by <a href="https://yoursoft.in" rel="noopener">YourSoft</a></span>
       </div>
     </div>
   </footer>
+
+  <script>
+    // Mobile menu: the button opens and closes the link list.
+    (function () {
+      var nav = document.getElementById('nav');
+      var toggle = document.getElementById('nav-toggle');
+      toggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
 
 </body>
 </html>

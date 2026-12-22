@@ -12,7 +12,7 @@
   <!-- Google Search Console Verification - Replace YOUR_VERIFICATION_CODE with actual code from GSC -->
   <meta name="google-site-verification" content="QHE5zoZMr8arh3O0-guB5fSqW-kQEHR268Fbt72kvzw">
 
-  <meta name="theme-color" content="#0C0C1E">
+  <meta name="theme-color" content="#F2F6F8">
 
   <!-- Canonical URL -->
   <link rel="canonical" href="https://expensemanager.pro/privacy-policy.html" />
@@ -35,264 +35,277 @@
   <link rel="icon" type="image/png" href="assets/logo.png" />
   <link rel="apple-touch-icon" href="assets/logo.png" />
 
-  <link rel="stylesheet" href="assets/style.css">
-  <style>
-    .glass-card {
-      background: rgba(29, 29, 53, 0.6);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(123, 97, 255, 0.2);
-    }
-  </style>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 
-<body class="bg-[#0C0C1E] text-white font-sans overflow-x-hidden">
+<body>
 
-  <!-- Navbar -->
-  <nav class="flex justify-between items-center px-6 md:px-16 py-4 bg-[#0C0C1E]/90 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-white/5">
-    <a href="index.html" class="flex items-center gap-3">
-      <img src="assets/logo.png" alt="Expense Manager Logo" class="w-9 h-9 rounded-xl" />
-      <span class="text-2xl font-bold text-white">Expense Manager</span>
-    </a>
-    <div class="flex items-center gap-6">
-      <a href="index.html" class="text-gray-300 hover:text-[#7B61FF] transition hidden md:block">Home</a>
-      <a href="https://play.google.com/store/apps/details?id=vsolutions.expenses"
-         class="bg-gradient-to-r from-[#7B61FF] to-[#9D7BFF] hover:from-[#6247FF] hover:to-[#8B6BFF] text-white px-6 py-2.5 rounded-full font-medium transition-all flex items-center justify-center gap-2 shadow-lg shadow-[#7B61FF]/25"
-         target="_blank"
-         rel="noopener noreferrer">
-        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
-        </svg>
-        <span class="hidden sm:inline">Download</span>
+  <nav class="nav" id="nav" aria-label="Main">
+    <div class="container nav-inner">
+      <a href="./" class="logo" aria-label="Expense Manager home">
+        <img src="assets/logo.png" alt="Expense Manager Logo" width="40" height="40">
+        <span>Expense Manager</span>
       </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#privacy">Privacy</a></li>
+        <li><a href="index.html#premium">Premium</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+      <a href="index.html#download" class="btn nav-cta">Get the app</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </nav>
 
-  <!-- Background Elements -->
-  <div class="fixed inset-0 overflow-hidden pointer-events-none">
-    <div class="absolute top-1/4 left-0 w-96 h-96 bg-[#7B61FF]/10 rounded-full blur-3xl"></div>
-    <div class="absolute bottom-1/4 right-0 w-80 h-80 bg-[#FF6B9D]/5 rounded-full blur-3xl"></div>
-  </div>
-
   <!-- Main Content -->
-  <main class="relative max-w-4xl mx-auto px-6 pt-32 pb-20 leading-relaxed">
+  <main class="page wrap">
 
     <!-- Header -->
-    <div class="text-center mb-12">
-      <span class="inline-block px-4 py-1.5 bg-[#7B61FF]/20 text-[#9D7BFF] rounded-full text-sm font-semibold mb-6">LEGAL</span>
-      <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">
+    <div class="page-head center">
+      <span class="kicker">LEGAL</span>
+      <h1>
         Privacy Policy
       </h1>
-      <p class="text-xl">
-        <span class="bg-gradient-to-r from-[#7B61FF] via-[#9D7BFF] to-[#FF6B9D] bg-clip-text text-transparent font-semibold">Expense Manager</span>
+      <p class="lead">
+        <span class="hl">Expense Manager</span>
       </p>
     </div>
 
     <!-- Content Card -->
-    <div class="glass-card rounded-3xl p-8 md:p-12">
-      <p class="text-gray-300 text-lg">Expense Manager ("App", "we", "our", or "us") is a personal finance application designed to help users manage expenses, income, budgets, savings goals, recurring transactions, payment methods, and financial records.</p>
-      <p class="mt-4 text-gray-300">This Privacy Policy explains how information is stored, processed, and shared when you use Expense Manager on Android or iOS.</p>
-      <p class="mt-4 text-gray-300">Expense Manager is designed with privacy and local data storage in mind. We do not operate or maintain our own backend servers or databases for storing users' financial records.</p>
-      <p class="mt-4 text-gray-300">By using the App, you acknowledge the practices described in this Privacy Policy.</p>
-      <p class="mt-4 text-gray-300"><strong class="text-white">Last Updated: December 15, 2026</strong></p>
+    <div class="doc">
+      <p class="lead">Expense Manager ("App", "we", "our", or "us") is a personal finance application designed to help users manage expenses, income, budgets, savings goals, recurring transactions, payment methods, and financial records.</p>
+      <p>This Privacy Policy explains how information is stored, processed, and shared when you use Expense Manager on Android or iOS.</p>
+      <p>Expense Manager is designed with privacy and local data storage in mind. We do not operate or maintain our own backend servers or databases for storing users' financial records.</p>
+      <p>By using the App, you acknowledge the practices described in this Privacy Policy.</p>
+      <p><strong>Last Updated: December 15, 2026</strong></p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">1</span>Information We Collect</h3>
-      <p class="text-gray-300">Expense Manager primarily stores your financial information locally on your device.</p>
-      <p class="mt-4 text-gray-300">We do not directly collect or centrally store your personal financial records on developer-operated servers.</p>
-      <p class="mt-4 text-gray-300">Depending on the features you use and the third-party services integrated into the App, certain technical, diagnostic, feature usage, advertising, or service-related information may be processed by third-party providers.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">1.1 Financial Information</h4>
-      <p class="text-gray-300">You may enter information such as:</p>
-      <ul class="list-none space-y-3 mt-4"><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Expenses and income</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Budgets and savings goals</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Categories and payment methods</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Transaction descriptions and notes</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Recurring transactions and reminders</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Receipt images and attachments</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Financial information associated with different profiles</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Account and payment-related information</li></ul>
-      <p class="mt-4 text-gray-300">This information is stored locally on your device in the App's database.</p>
-      <p class="mt-4 text-gray-300">Your financial records are not automatically transmitted to any developer-operated server.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">1.2 Technical, Usage, and Diagnostic Information</h4>
-      <p class="text-gray-300">Depending on the third-party services enabled in the App, certain technical information may be processed, including:</p>
-      <ul class="list-none space-y-3 mt-4"><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Device model and operating system version</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>App version and technical identifiers</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Crash reports and diagnostic information</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>General app usage information</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Advertising identifiers, where available and permitted</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>IP address and related network information</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Advertising impressions, clicks, and interactions</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Information required for service functionality and fraud prevention</li></ul>
-      <p class="mt-4 text-gray-300">The information processed depends on the third-party SDKs, their configuration, and your device privacy settings.</p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">1</span>Information We Collect</h3>
+      <p>Expense Manager primarily stores your financial information locally on your device.</p>
+      <p>We do not directly collect or centrally store your personal financial records on developer-operated servers.</p>
+      <p>Depending on the features you use and the third-party services integrated into the App, certain technical, diagnostic, feature usage, advertising, or service-related information may be processed by third-party providers.</p>
+      <h4>1.1 Financial Information</h4>
+      <p>You may enter information such as:</p>
+      <ul class="plain"><li class="bullet"><span class="dot"></span>Expenses and income</li><li class="bullet"><span class="dot"></span>Budgets and savings goals</li><li class="bullet"><span class="dot"></span>Categories and payment methods</li><li class="bullet"><span class="dot"></span>Transaction descriptions and notes</li><li class="bullet"><span class="dot"></span>Recurring transactions and reminders</li><li class="bullet"><span class="dot"></span>Receipt images and attachments</li><li class="bullet"><span class="dot"></span>Financial information associated with different profiles</li><li class="bullet"><span class="dot"></span>Account and payment-related information</li></ul>
+      <p>This information is stored locally on your device in the App's database.</p>
+      <p>Your financial records are not automatically transmitted to any developer-operated server.</p>
+      <h4>1.2 Technical, Usage, and Diagnostic Information</h4>
+      <p>Depending on the third-party services enabled in the App, certain technical information may be processed, including:</p>
+      <ul class="plain"><li class="bullet"><span class="dot"></span>Device model and operating system version</li><li class="bullet"><span class="dot"></span>App version and technical identifiers</li><li class="bullet"><span class="dot"></span>Crash reports and diagnostic information</li><li class="bullet"><span class="dot"></span>General app usage information</li><li class="bullet"><span class="dot"></span>Advertising identifiers, where available and permitted</li><li class="bullet"><span class="dot"></span>IP address and related network information</li><li class="bullet"><span class="dot"></span>Advertising impressions, clicks, and interactions</li><li class="bullet"><span class="dot"></span>Information required for service functionality and fraud prevention</li></ul>
+      <p>The information processed depends on the third-party SDKs, their configuration, and your device privacy settings.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">2</span>Information You Provide</h3>
-      <p class="text-gray-300">Information you manually enter into Expense Manager is used to provide the App's functionality.</p>
-      <p class="mt-4 text-gray-300">Your financial records are stored locally on your device.</p>
-      <p class="mt-4 text-gray-300">The App supports multiple profiles, allowing you to organize and manage financial records separately.</p>
-      <p class="mt-4 text-gray-300">Expense Manager does not operate a developer-managed backend server. Financial records entered into the App remain on your device unless you explicitly use a third-party service, such as Google Drive Backup &amp; Restore, to transfer or store backup data.</p>
-      <p class="mt-4 text-gray-300">You are responsible for maintaining appropriate backups of important financial information.</p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">2</span>Information You Provide</h3>
+      <p>Information you manually enter into Expense Manager is used to provide the App's functionality.</p>
+      <p>Your financial records are stored locally on your device.</p>
+      <p>The App supports multiple profiles, allowing you to organize and manage financial records separately.</p>
+      <p>Expense Manager does not operate a developer-managed backend server. Financial records entered into the App remain on your device unless you explicitly use a third-party service, such as Google Drive Backup &amp; Restore, to transfer or store backup data.</p>
+      <p>You are responsible for maintaining appropriate backups of important financial information.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">3</span>How We Use Your Information</h3>
-      <p class="text-gray-300">Information stored within the App is used to provide its features and functionality, including:</p>
-      <ul class="list-none space-y-3 mt-4"><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Managing expenses and income</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Creating and managing budgets</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Tracking savings goals</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Managing recurring transactions</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Generating financial reports and statements</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Managing payment methods</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Attaching receipts and supporting documents</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Scheduling reminders and notifications</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Providing backup and restore functionality</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Protecting access to the App</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Verifying premium purchase entitlements</li></ul>
-      <p class="mt-4 text-gray-300">Third-party services may process technical, diagnostic, feature usage, advertising, or purchase-related information to provide their respective services.</p>
-      <p class="mt-4 text-gray-300">Your locally stored financial records are not used by us for advertising or marketing.</p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">3</span>How We Use Your Information</h3>
+      <p>Information stored within the App is used to provide its features and functionality, including:</p>
+      <ul class="plain"><li class="bullet"><span class="dot"></span>Managing expenses and income</li><li class="bullet"><span class="dot"></span>Creating and managing budgets</li><li class="bullet"><span class="dot"></span>Tracking savings goals</li><li class="bullet"><span class="dot"></span>Managing recurring transactions</li><li class="bullet"><span class="dot"></span>Generating financial reports and statements</li><li class="bullet"><span class="dot"></span>Managing payment methods</li><li class="bullet"><span class="dot"></span>Attaching receipts and supporting documents</li><li class="bullet"><span class="dot"></span>Scheduling reminders and notifications</li><li class="bullet"><span class="dot"></span>Providing backup and restore functionality</li><li class="bullet"><span class="dot"></span>Protecting access to the App</li><li class="bullet"><span class="dot"></span>Verifying premium purchase entitlements</li></ul>
+      <p>Third-party services may process technical, diagnostic, feature usage, advertising, or purchase-related information to provide their respective services.</p>
+      <p>Your locally stored financial records are not used by us for advertising or marketing.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#4ECDC4] to-[#44A08D] rounded-lg flex items-center justify-center text-sm">4</span>Data Storage and Security</h3>
-      <p class="text-gray-300">Expense Manager stores financial information locally on your device.</p>
-      <p class="mt-4 text-gray-300">The App uses local database storage and applicable security mechanisms to help protect stored information.</p>
-      <p class="mt-4 text-gray-300">Depending on the platform and device, security features may include:</p>
-      <ul class="list-none space-y-3 mt-4"><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#4ECDC4] rounded-full mt-2 flex-shrink-0"></span>Device-level security</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#4ECDC4] rounded-full mt-2 flex-shrink-0"></span>Biometric authentication using Face ID or Touch ID on supported iOS devices</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#4ECDC4] rounded-full mt-2 flex-shrink-0"></span>Fingerprint authentication on supported Android devices</li></ul>
-      <p class="mt-4 text-gray-300">Expense Manager does not synchronize your financial records with any developer-operated server.</p>
-      <p class="mt-4 text-gray-300">Your data remains within the local application storage unless you choose to export, share, or back it up using an available third-party service.</p>
-      <p class="mt-4 text-gray-300">We do not receive or store your fingerprint or facial biometric templates. Biometric authentication is handled through the device's operating system.</p>
-      <p class="mt-4 text-gray-300">Although we take reasonable steps to protect locally stored information, no storage or security mechanism can guarantee absolute security.</p>
-      <p class="mt-4 text-gray-300">You are responsible for maintaining appropriate device security and keeping backups of important financial records.</p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">4</span>Data Storage and Security</h3>
+      <p>Expense Manager stores financial information locally on your device.</p>
+      <p>The App uses local database storage and applicable security mechanisms to help protect stored information.</p>
+      <p>Depending on the platform and device, security features may include:</p>
+      <ul class="plain"><li class="bullet"><span class="dot"></span>Device-level security</li><li class="bullet"><span class="dot"></span>Biometric authentication using Face ID or Touch ID on supported iOS devices</li><li class="bullet"><span class="dot"></span>Fingerprint authentication on supported Android devices</li></ul>
+      <p>Expense Manager does not synchronize your financial records with any developer-operated server.</p>
+      <p>Your data remains within the local application storage unless you choose to export, share, or back it up using an available third-party service.</p>
+      <p>We do not receive or store your fingerprint or facial biometric templates. Biometric authentication is handled through the device's operating system.</p>
+      <p>Although we take reasonable steps to protect locally stored information, no storage or security mechanism can guarantee absolute security.</p>
+      <p>You are responsible for maintaining appropriate device security and keeping backups of important financial records.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">5</span>Permissions</h3>
-      <p class="text-gray-300">The App requests permissions only when required for a particular feature.</p>
-      <p class="mt-4 text-gray-300">Available permissions and functionality may differ between Android and iOS.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">5.1 Camera and Photos</h4>
-      <p class="text-gray-300">Camera or photo library access may be requested to capture or select receipt images and attach them to transactions.</p>
-      <p class="mt-4 text-gray-300">Access is requested when you use the relevant functionality.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">5.2 Notifications</h4>
-      <p class="text-gray-300">Notification permissions are used for reminders, scheduled expenses, recurring transactions, and other user-configured alerts.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">5.3 Biometric Authentication</h4>
-      <p class="text-gray-300">The App may use the device's supported biometric authentication mechanism to protect access to the application.</p>
-      <p class="mt-4 text-gray-300">On iOS, this may include Face ID or Touch ID. On Android, this may include fingerprint or other supported biometric authentication.</p>
-      <p class="mt-4 text-gray-300">Biometric verification is handled by the operating system.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">5.4 Google Sign-In and Google Drive</h4>
-      <p class="text-gray-300">Google authentication is used when you choose to connect your Google Account for optional backup and restore functionality.</p>
-      <p class="mt-4 text-gray-300">The App accesses only the permissions required for the selected functionality.</p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">5</span>Permissions</h3>
+      <p>The App requests permissions only when required for a particular feature.</p>
+      <p>Available permissions and functionality may differ between Android and iOS.</p>
+      <h4>5.1 Camera and Photos</h4>
+      <p>Camera or photo library access may be requested to capture or select receipt images and attach them to transactions.</p>
+      <p>Access is requested when you use the relevant functionality.</p>
+      <h4>5.2 Notifications</h4>
+      <p>Notification permissions are used for reminders, scheduled expenses, recurring transactions, and other user-configured alerts.</p>
+      <h4>5.3 Biometric Authentication</h4>
+      <p>The App may use the device's supported biometric authentication mechanism to protect access to the application.</p>
+      <p>On iOS, this may include Face ID or Touch ID. On Android, this may include fingerprint or other supported biometric authentication.</p>
+      <p>Biometric verification is handled by the operating system.</p>
+      <h4>5.4 Google Sign-In and Google Drive</h4>
+      <p>Google authentication is used when you choose to connect your Google Account for optional backup and restore functionality.</p>
+      <p>The App accesses only the permissions required for the selected functionality.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#FFB347] to-[#FFCC33] rounded-lg flex items-center justify-center text-sm">6</span>Advertising</h3>
-      <p class="text-gray-300">Expense Manager may display advertisements to users who have not purchased the Premium Lifetime upgrade.</p>
-      <p class="mt-4 text-gray-300">We use Google AdMob to display advertisements.</p>
-      <p class="mt-4 text-gray-300">Google AdMob and its associated technologies may process information such as:</p>
-      <ul class="list-none space-y-3 mt-4"><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#FFB347] rounded-full mt-2 flex-shrink-0"></span>Advertising identifiers, where available and permitted</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#FFB347] rounded-full mt-2 flex-shrink-0"></span>Device and application information</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#FFB347] rounded-full mt-2 flex-shrink-0"></span>IP address and related network information</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#FFB347] rounded-full mt-2 flex-shrink-0"></span>Advertising impressions, clicks, and interactions</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#FFB347] rounded-full mt-2 flex-shrink-0"></span>Information used for advertising delivery, measurement, fraud prevention, and diagnostics</li></ul>
-      <p class="mt-4 text-gray-300">The precise information processed depends on Google's services, advertising configuration, applicable consent requirements, and your device privacy settings.</p>
-      <p class="mt-4 text-gray-300">On iOS, advertising tracking is subject to Apple's App Tracking Transparency requirements where applicable.</p>
-      <p class="mt-4 text-gray-300">If the App performs tracking that requires permission under Apple's rules, it will request the appropriate permission before performing such tracking.</p>
-      <p class="mt-4 text-gray-300">You can manage applicable advertising and privacy settings through your device settings.</p>
-      <p class="mt-4 text-gray-300">Users who purchase Premium Lifetime can remove advertisements from the App.</p>
-      <p class="mt-4 text-gray-300">For more information about Google's data practices, please refer to:</p>
-      <p class="mt-4 text-gray-300"><a href="https://policies.google.com/privacy" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">6</span>Advertising</h3>
+      <p>Expense Manager may display advertisements to users who have not purchased the Premium Lifetime upgrade.</p>
+      <p>We use Google AdMob to display advertisements.</p>
+      <p>Google AdMob and its associated technologies may process information such as:</p>
+      <ul class="plain"><li class="bullet"><span class="dot"></span>Advertising identifiers, where available and permitted</li><li class="bullet"><span class="dot"></span>Device and application information</li><li class="bullet"><span class="dot"></span>IP address and related network information</li><li class="bullet"><span class="dot"></span>Advertising impressions, clicks, and interactions</li><li class="bullet"><span class="dot"></span>Information used for advertising delivery, measurement, fraud prevention, and diagnostics</li></ul>
+      <p>The precise information processed depends on Google's services, advertising configuration, applicable consent requirements, and your device privacy settings.</p>
+      <p>On iOS, advertising tracking is subject to Apple's App Tracking Transparency requirements where applicable.</p>
+      <p>If the App performs tracking that requires permission under Apple's rules, it will request the appropriate permission before performing such tracking.</p>
+      <p>You can manage applicable advertising and privacy settings through your device settings.</p>
+      <p>Users who purchase Premium Lifetime can remove advertisements from the App.</p>
+      <p>For more information about Google's data practices, please refer to:</p>
+      <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">7</span>Analytics and Crash Diagnostics</h3>
-      <p class="text-gray-300">The App uses Firebase services provided by Google for usage analytics, crash reporting, and maintaining application stability.</p>
-      <p class="mt-4 text-gray-300">These services may process information such as:</p>
-      <ul class="list-none space-y-3 mt-4"><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>General app usage and interactions</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>App, device, and operating system information</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Approximate region and technical identifiers</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Crash logs and diagnostic information</li></ul>
-      <p class="mt-4 text-gray-300">This helps us understand how the App is used, fix problems, and improve it. Your financial records are not included in usage analytics.</p>
-      <p class="mt-4 text-gray-300">For more information about Google's Firebase data practices:</p>
-      <p class="mt-4 text-gray-300"><a href="https://firebase.google.com/support/privacy" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">7</span>Analytics and Crash Diagnostics</h3>
+      <p>The App uses Firebase services provided by Google for usage analytics, crash reporting, and maintaining application stability.</p>
+      <p>These services may process information such as:</p>
+      <ul class="plain"><li class="bullet"><span class="dot"></span>General app usage and interactions</li><li class="bullet"><span class="dot"></span>App, device, and operating system information</li><li class="bullet"><span class="dot"></span>Approximate region and technical identifiers</li><li class="bullet"><span class="dot"></span>Crash logs and diagnostic information</li></ul>
+      <p>This helps us understand how the App is used, fix problems, and improve it. Your financial records are not included in usage analytics.</p>
+      <p>For more information about Google's Firebase data practices:</p>
+      <p><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">8</span>In-App Purchases</h3>
-      <p class="text-gray-300">Expense Manager offers an optional Premium Lifetime upgrade.</p>
-      <p class="mt-4 text-gray-300">Purchases are processed by the applicable platform provider:</p>
-      <p class="mt-4 text-gray-300"><strong class="text-white">Android:</strong> Google Play Billing</p>
-      <p class="mt-4 text-gray-300"><strong class="text-white">iOS:</strong> Apple's App Store and StoreKit</p>
-      <p class="mt-4 text-gray-300">Payment processing is handled by Google or Apple, as applicable.</p>
-      <p class="mt-4 text-gray-300">We do not receive or store your complete payment card number, banking credentials, or payment account passwords through the App's purchase flow.</p>
-      <p class="mt-4 text-gray-300">Purchase-related information may be used to:</p>
-      <ul class="list-none space-y-3 mt-4"><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Verify premium purchase entitlements</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Enable premium features</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Restore eligible purchases</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Remove advertisements after a successful premium purchase</li></ul>
-      <p class="mt-4 text-gray-300">Purchase history and payment records may be retained by the applicable platform provider according to its policies.</p>
-      <p class="mt-4 text-gray-300">For more information:</p>
-      <p class="mt-4 text-gray-300"><strong class="text-white">Apple Privacy Policy:</strong> <a href="https://www.apple.com/legal/privacy/" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a></p>
-      <p class="mt-4 text-gray-300"><strong class="text-white">Google Privacy Policy:</strong> <a href="https://policies.google.com/privacy" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">8</span>In-App Purchases</h3>
+      <p>Expense Manager offers an optional Premium Lifetime upgrade.</p>
+      <p>Purchases are processed by the applicable platform provider:</p>
+      <p><strong>Android:</strong> Google Play Billing</p>
+      <p><strong>iOS:</strong> Apple's App Store and StoreKit</p>
+      <p>Payment processing is handled by Google or Apple, as applicable.</p>
+      <p>We do not receive or store your complete payment card number, banking credentials, or payment account passwords through the App's purchase flow.</p>
+      <p>Purchase-related information may be used to:</p>
+      <ul class="plain"><li class="bullet"><span class="dot"></span>Verify premium purchase entitlements</li><li class="bullet"><span class="dot"></span>Enable premium features</li><li class="bullet"><span class="dot"></span>Restore eligible purchases</li><li class="bullet"><span class="dot"></span>Remove advertisements after a successful premium purchase</li></ul>
+      <p>Purchase history and payment records may be retained by the applicable platform provider according to its policies.</p>
+      <p>For more information:</p>
+      <p><strong>Apple Privacy Policy:</strong> <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a></p>
+      <p><strong>Google Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">9</span>Google Drive Backup and Restore</h3>
-      <p class="text-gray-300">Google Drive Backup &amp; Restore is an optional feature.</p>
-      <p class="mt-4 text-gray-300">If you choose to connect your Google Account and use this functionality:</p>
-      <ul class="list-none space-y-3 mt-4"><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>The App requests the necessary Google authentication and Drive permissions.</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Backup files are uploaded to the designated Expense Manager backup location in your Google Drive.</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Backup files may contain financial records, profile information, and associated attachments.</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>You can restore your backup when needed.</li><li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#7B61FF] rounded-full mt-2 flex-shrink-0"></span>Backup operations communicate directly with Google's services.</li></ul>
-      <p class="mt-4 text-gray-300">Expense Manager does not operate an intermediary backup server or maintain a separate central database of your backup files.</p>
-      <p class="mt-4 text-gray-300">Your use of Google Drive is also subject to Google's terms and privacy practices.</p>
-      <p class="mt-4 text-gray-300">You can disconnect Expense Manager from your Google Account through your Google Account security settings.</p>
-      <p class="mt-4 text-gray-300">You can manage or delete Expense Manager backup data through Google Drive and the available backup management functionality.</p>
-      <p class="mt-4 text-gray-300">To manage third-party application access, visit:</p>
-      <p class="mt-4 text-gray-300"><a href="https://myaccount.google.com/permissions" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a></p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">9</span>Google Drive Backup and Restore</h3>
+      <p>Google Drive Backup &amp; Restore is an optional feature.</p>
+      <p>If you choose to connect your Google Account and use this functionality:</p>
+      <ul class="plain"><li class="bullet"><span class="dot"></span>The App requests the necessary Google authentication and Drive permissions.</li><li class="bullet"><span class="dot"></span>Backup files are uploaded to the designated Expense Manager backup location in your Google Drive.</li><li class="bullet"><span class="dot"></span>Backup files may contain financial records, profile information, and associated attachments.</li><li class="bullet"><span class="dot"></span>You can restore your backup when needed.</li><li class="bullet"><span class="dot"></span>Backup operations communicate directly with Google's services.</li></ul>
+      <p>Expense Manager does not operate an intermediary backup server or maintain a separate central database of your backup files.</p>
+      <p>Your use of Google Drive is also subject to Google's terms and privacy practices.</p>
+      <p>You can disconnect Expense Manager from your Google Account through your Google Account security settings.</p>
+      <p>You can manage or delete Expense Manager backup data through Google Drive and the available backup management functionality.</p>
+      <p>To manage third-party application access, visit:</p>
+      <p><a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a></p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#FF6B9D] to-[#FF8E53] rounded-lg flex items-center justify-center text-sm">10</span>Data Retention and Deletion</h3>
-      <p class="text-gray-300">Your financial records are stored locally on your device and remain there until you delete them or remove the App and its associated local application data.</p>
-      <p class="mt-4 text-gray-300">Expense Manager does not maintain a central developer-operated database of users' financial records.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">10.1 Deleting Local Information</h4>
-      <p class="text-gray-300">You can remove locally stored information by:</p>
-      <ul class="list-none space-y-3 mt-4">
-        <li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#FF6B9D] rounded-full mt-2 flex-shrink-0"></span>Using the relevant data deletion or reset functionality provided within the App, where available.</li>
-        <li class="flex items-start gap-3 text-gray-300"><span class="w-2 h-2 bg-[#FF6B9D] rounded-full mt-2 flex-shrink-0"></span>Uninstalling the App to remove its locally stored application data.</li>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">10</span>Data Retention and Deletion</h3>
+      <p>Your financial records are stored locally on your device and remain there until you delete them or remove the App and its associated local application data.</p>
+      <p>Expense Manager does not maintain a central developer-operated database of users' financial records.</p>
+      <h4>10.1 Deleting Local Information</h4>
+      <p>You can remove locally stored information by:</p>
+      <ul class="plain">
+        <li class="bullet"><span class="dot"></span>Using the relevant data deletion or reset functionality provided within the App, where available.</li>
+        <li class="bullet"><span class="dot"></span>Uninstalling the App to remove its locally stored application data.</li>
       </ul>
-      <p class="mt-4 text-gray-300">Please export or back up important information before deleting local data.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">10.2 Deleting Google Drive Backups</h4>
-      <p class="text-gray-300">If you have used Google Drive Backup &amp; Restore, backup files may remain in your Google Drive account even after uninstalling Expense Manager.</p>
-      <p class="mt-4 text-gray-300">You can delete these backup files directly from Google Drive or manage the application's access through your Google Account settings.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">10.3 Disconnecting Google Account Access</h4>
-      <p class="text-gray-300">To disconnect Expense Manager from your Google Account, visit:</p>
-      <p class="mt-4 text-gray-300"><a href="https://myaccount.google.com/permissions" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a></p>
-      <p class="mt-4 text-gray-300">Locate Expense Manager and remove its access if you no longer wish to use Google Drive integration.</p>
-      <h4 class="text-lg font-semibold text-white mt-6 mb-3">10.4 Privacy-Related Requests</h4>
-      <p class="text-gray-300">For questions or assistance concerning your information and privacy, you can contact us at:</p>
-      <p class="mt-4 text-gray-300"><a href="mailto:vappsolution@gmail.com" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition">vappsolution@gmail.com</a></p>
-      <p class="mt-4 text-gray-300">Please note that deleting the App does not automatically delete backup files stored in Google Drive or purchase records retained by Apple or Google.</p>
+      <p>Please export or back up important information before deleting local data.</p>
+      <h4>10.2 Deleting Google Drive Backups</h4>
+      <p>If you have used Google Drive Backup &amp; Restore, backup files may remain in your Google Drive account even after uninstalling Expense Manager.</p>
+      <p>You can delete these backup files directly from Google Drive or manage the application's access through your Google Account settings.</p>
+      <h4>10.3 Disconnecting Google Account Access</h4>
+      <p>To disconnect Expense Manager from your Google Account, visit:</p>
+      <p><a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a></p>
+      <p>Locate Expense Manager and remove its access if you no longer wish to use Google Drive integration.</p>
+      <h4>10.4 Privacy-Related Requests</h4>
+      <p>For questions or assistance concerning your information and privacy, you can contact us at:</p>
+      <p><a href="mailto:vappsolution@gmail.com">vappsolution@gmail.com</a></p>
+      <p>Please note that deleting the App does not automatically delete backup files stored in Google Drive or purchase records retained by Apple or Google.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">11</span>Third-Party Services</h3>
-      <p class="text-gray-300">Expense Manager may integrate third-party services to provide specific functionality.</p>
-      <p class="mt-4 text-gray-300">Depending on the platform and App version, these may include:</p>
-      <div class="overflow-x-auto mt-4"><table class="w-full border-collapse text-left text-gray-300"><thead><tr><th class="p-3 border border-white/10 text-white">Third-Party Service</th><th class="p-3 border border-white/10 text-white">Purpose</th></tr></thead><tbody>
-        <tr><td class="p-3 border border-white/10">Google AdMob</td><td class="p-3 border border-white/10">Advertising</td></tr>
-        <tr><td class="p-3 border border-white/10">Firebase</td><td class="p-3 border border-white/10">Usage analytics, crash reporting, and diagnostics</td></tr>
-        <tr><td class="p-3 border border-white/10">Google Sign-In</td><td class="p-3 border border-white/10">Authentication for optional backup functionality</td></tr>
-        <tr><td class="p-3 border border-white/10">Google Drive API</td><td class="p-3 border border-white/10">Optional cloud backup and restore</td></tr>
-        <tr><td class="p-3 border border-white/10">Apple StoreKit</td><td class="p-3 border border-white/10">iOS in-app purchases</td></tr>
-        <tr><td class="p-3 border border-white/10">Google Play Billing</td><td class="p-3 border border-white/10">Android in-app purchases</td></tr>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">11</span>Third-Party Services</h3>
+      <p>Expense Manager may integrate third-party services to provide specific functionality.</p>
+      <p>Depending on the platform and App version, these may include:</p>
+      <div class="table-wrap"><table><thead><tr><th>Third-Party Service</th><th>Purpose</th></tr></thead><tbody>
+        <tr><td>Google AdMob</td><td>Advertising</td></tr>
+        <tr><td>Firebase</td><td>Usage analytics, crash reporting, and diagnostics</td></tr>
+        <tr><td>Google Sign-In</td><td>Authentication for optional backup functionality</td></tr>
+        <tr><td>Google Drive API</td><td>Optional cloud backup and restore</td></tr>
+        <tr><td>Apple StoreKit</td><td>iOS in-app purchases</td></tr>
+        <tr><td>Google Play Billing</td><td>Android in-app purchases</td></tr>
       </tbody></table></div>
-      <p class="mt-4 text-gray-300">These services are provided and operated by their respective providers.</p>
-      <p class="mt-4 text-gray-300">When you use features involving these services, certain information may be processed directly by those providers according to their respective privacy policies and service terms.</p>
-      <p class="mt-4 text-gray-300">Expense Manager does not operate the servers or infrastructure of these third-party providers.</p>
-      <p class="mt-4 text-gray-300">We encourage users to review the privacy policies of these providers.</p>
+      <p>These services are provided and operated by their respective providers.</p>
+      <p>When you use features involving these services, certain information may be processed directly by those providers according to their respective privacy policies and service terms.</p>
+      <p>Expense Manager does not operate the servers or infrastructure of these third-party providers.</p>
+      <p>We encourage users to review the privacy policies of these providers.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#FF6B9D] to-[#FF8E53] rounded-lg flex items-center justify-center text-sm">12</span>Children's Privacy</h3>
-      <p class="text-gray-300">Expense Manager is a general-purpose personal finance application and is not specifically designed for children.</p>
-      <p class="mt-4 text-gray-300">We do not knowingly collect personal information from children through developer-operated servers.</p>
-      <p class="mt-4 text-gray-300">If you believe that personal information has been provided to us inappropriately, please contact us.</p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">12</span>Children's Privacy</h3>
+      <p>Expense Manager is a general-purpose personal finance application and is not specifically designed for children.</p>
+      <p>We do not knowingly collect personal information from children through developer-operated servers.</p>
+      <p>If you believe that personal information has been provided to us inappropriately, please contact us.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">13</span>Changes to This Privacy Policy</h3>
-      <p class="text-gray-300">We may update this Privacy Policy periodically to reflect changes in the App, its features, third-party services, or applicable legal requirements.</p>
-      <p class="mt-4 text-gray-300">Any changes will be published on this webpage with an updated revision date.</p>
-      <p class="mt-4 text-gray-300">We encourage users to review this policy periodically.</p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">13</span>Changes to This Privacy Policy</h3>
+      <p>We may update this Privacy Policy periodically to reflect changes in the App, its features, third-party services, or applicable legal requirements.</p>
+      <p>Any changes will be published on this webpage with an updated revision date.</p>
+      <p>We encourage users to review this policy periodically.</p>
 
-      <hr class="my-10 border-white/10">
-      <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3"><span class="w-8 h-8 bg-gradient-to-br from-[#7B61FF] to-[#9D7BFF] rounded-lg flex items-center justify-center text-sm">14</span>Contact Us</h3>
-      <p class="text-gray-300">If you have questions, concerns, or requests relating to this Privacy Policy or your information, please contact:</p>
-      <p class="mt-4 text-gray-300"><strong class="text-white">Email:</strong> <a href="mailto:vappsolution@gmail.com" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition">vappsolution@gmail.com</a></p>
-      <p class="mt-4 text-gray-300"><strong class="text-white">Website:</strong> <a href="https://expensemanager.pro/" class="text-[#7B61FF] hover:text-[#9D7BFF] underline transition">https://expensemanager.pro/</a></p>
-      <hr class="my-6 border-white/10">
-      <p class="text-gray-300"><strong class="text-white">Expense Manager</strong></p>
-      <p class="mt-2 text-gray-300">Developed by Uttam Panchasara</p>
-      <p class="mt-2 text-gray-300">© 2026 Expense Manager. All rights reserved.</p>
+      <hr>
+      <h3 class="h-ico"><span class="num sq">14</span>Contact Us</h3>
+      <p>If you have questions, concerns, or requests relating to this Privacy Policy or your information, please contact:</p>
+      <p><strong>Email:</strong> <a href="mailto:vappsolution@gmail.com">vappsolution@gmail.com</a></p>
+      <p><strong>Website:</strong> <a href="https://expensemanager.pro/">https://expensemanager.pro/</a></p>
+      <hr>
+      <p><strong>Expense Manager</strong></p>
+      <p>Made by <a href="https://yoursoft.in" rel="noopener">YourSoft</a></p>
+      <p>© 2026 Expense Manager. All rights reserved.</p>
     </div>
   </main>
 
   <!-- Footer -->
-  <footer class="relative py-12 px-6 border-t border-white/5">
-    <div class="max-w-6xl mx-auto">
-      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-        <div class="flex items-center gap-3">
-          <img src="assets/logo.png" alt="Expense Manager Logo" class="w-8 h-8 rounded-lg" />
-          <span class="text-white font-semibold text-lg">Expense Manager</span>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="./" class="logo"><img src="assets/logo.png" alt="Expense Manager Logo" width="40" height="40" loading="lazy"><span>Expense Manager</span></a>
+          <p>A free, offline expense tracker and budget planner for Android and iPhone. Made by <a href="https://yoursoft.in" rel="noopener">YourSoft</a>.</p>
         </div>
-
-        <div class="flex flex-wrap justify-center items-center gap-4 text-sm text-gray-400">
-          <a href="index.html" class="hover:text-[#7B61FF] transition">Home</a>
-          <span class="hidden md:inline">•</span>
-          <span>Developed by Uttam Panchasara</span>
-          <span class="hidden md:inline">•</span>
-          <a href="mailto:vappsolution@gmail.com" class="hover:text-[#7B61FF] transition">vappsolution@gmail.com</a>
+        <div>
+          <h4>App</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#premium">Premium</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Guides</h4>
+          <ul>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="expense-manager-for-pc.html">For PC</a></li>
+            <li><a href="expense-manager-iphone.html">For iPhone</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help and legal</h4>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="mailto:vappsolution@gmail.com?subject=Expense%20Manager%20support">Support</a></li>
+            <li><a href="https://yoursoft.in" rel="noopener">YourSoft</a></li>
+          </ul>
         </div>
       </div>
-
-      <div class="text-center mt-8 pt-8 border-t border-white/5">
-        <p class="text-gray-500 text-sm">
-          © 2026 Expense Manager — Made with <span class="text-red-500">❤️</span> in India
-        </p>
+      <div class="footer-bottom">
+        <span>© 2026 Expense Manager — Made with ❤️ in India</span>
+        <span>Made by <a href="https://yoursoft.in" rel="noopener">YourSoft</a></span>
       </div>
     </div>
   </footer>
+
+  <script>
+    // Mobile menu: the button opens and closes the link list.
+    (function () {
+      var nav = document.getElementById('nav');
+      var toggle = document.getElementById('nav-toggle');
+      toggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
 
 </body>
 </html>
